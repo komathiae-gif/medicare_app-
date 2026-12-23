@@ -1,0 +1,220 @@
+.add-medicine-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fc;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.medicine-form-card {
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 14px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 8px 30px rgba(18, 59, 112, 0.08);
+  box-sizing: border-box;
+}
+
+.form-heading {
+  text-align: center;
+  margin: 20px 0 30px;
+}
+
+.form-heading h1 {
+  color: #123b70;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.form-heading h2 {
+  color: #1e293b;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.form-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.back-dashboard {
+  display: inline-block;
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.back-dashboard:hover {
+  color: #123b70;
+}
+
+.medicine-form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.medicine-form-card label {
+  margin: 13px 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.medicine-form-card input,
+.medicine-form-card textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1e293b;
+  background: #ffffff;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.medicine-form-card input:focus,
+.medicine-form-card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.medicine-form-card textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.medicine-form-card button {
+  margin-top: 25px;
+  padding: 14px;
+  background: #123b70;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.medicine-form-card button:hover {
+  background: #2563eb;
+}
+
+.medicine-form-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 18px;
+  color: #123b70;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .medicine-form-card {
+    padding: 25px 20px;
+  }
+
+  .form-heading h2 {
+    font-size: 21px;
+  }
+}
+/* RECENT MEDICINE ACTIVITY */
+
+.activity-section {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 4px 15px rgba(18, 59, 112, 0.07);
+  margin-bottom: 35px;
+}
+
+.activity-section h2 {
+  color: #123b70;
+  font-size: 23px;
+  margin-bottom: 25px;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  background: #f4f7fc;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+}
+
+.activity-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  border-radius: 50%;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.activity-details h3 {
+  color: #123b70;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.activity-details p {
+  color: #475569;
+  margin-bottom: 5px;
+}
+
+.activity-details small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.activity-empty {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.activity-empty span {
+  font-size: 45px;
+}
+
+.activity-empty p {
+  color: #123b70;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.activity-empty small {
+  color: #64748b;
+}
+
+@media (max-width: 480px) {
+  .activity-section {
+    padding: 18px;
+  }
+
+  .activity-item {
+    padding: 13px;
+    gap: 12px;
+  }
+}
