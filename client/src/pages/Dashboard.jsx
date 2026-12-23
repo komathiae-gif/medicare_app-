@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Dashboard.css'
 
+const API_URL = 'https://medicareapp-one.vercel.app'
+
 function Dashboard() {
   const [medicines, setMedicines] = useState([])
   const [message, setMessage] = useState('')
@@ -62,7 +64,7 @@ function Dashboard() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/medicines',
+        `${API_URL}/api/medicines`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -104,7 +106,7 @@ function Dashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/medicines/${id}/taken`,
+        `${API_URL}/api/medicines/${id}/taken`,
         {
           method: 'PATCH',
           headers: {
@@ -156,7 +158,7 @@ function Dashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/medicines/${medicine._id}`,
+        `${API_URL}/api/medicines/${medicine._id}`,
         {
           method: 'PUT',
           headers: {
@@ -206,7 +208,7 @@ function Dashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/medicines/${id}`,
+        `${API_URL}/api/medicines/${id}`,
         {
           method: 'DELETE',
           headers: {

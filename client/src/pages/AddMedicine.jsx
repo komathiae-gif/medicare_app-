@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './AddMedicine.css'
 
+const API_URL = 'https://medicareapp-one.vercel.app'
+
 function AddMedicine() {
   const [medicineName, setMedicineName] = useState('')
   const [dosage, setDosage] = useState('')
@@ -27,7 +29,7 @@ function AddMedicine() {
     setLoading(true)
 
     try {
-      const response = await fetch('http://localhost:5000/api/medicines', {
+      const response = await fetch(`${API_URL}/api/medicines`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

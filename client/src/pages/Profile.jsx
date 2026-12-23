@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Profile.css'
 
+const API_URL = 'https://medicareapp-one.vercel.app'
+
 function Profile() {
   const [user, setUser] = useState(null)
   const [message, setMessage] = useState('')
@@ -22,7 +24,7 @@ function Profile() {
 
       try {
         const response = await fetch(
-          'http://localhost:5000/api/auth/profile',
+          `${API_URL}/api/auth/profile`,
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -63,7 +65,7 @@ function Profile() {
       const token = localStorage.getItem('token')
 
       const response = await fetch(
-        'http://localhost:5000/api/auth/change-password',
+        `${API_URL}/api/auth/change-password`,
         {
           method: 'PUT',
           headers: {

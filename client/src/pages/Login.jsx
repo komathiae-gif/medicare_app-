@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Login.css'
 
+const API_URL = 'https://medicareapp-one.vercel.app'
+
 function Login() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -14,15 +16,12 @@ function Login() {
     setMessage('')
 
     try {
-      const response = await fetch('http://localhost:5000/api/auth/login', {
+      const response = await fetch(`${API_URL}/api/auth/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
         },
-        body: JSON.stringify({
-          email,
-          password
-        })
+        body: JSON.stringify({ email, password })
       })
 
       const data = await response.json()
@@ -32,9 +31,7 @@ function Login() {
         return
       }
 
-      // Save JWT token
       localStorage.setItem('token', data.token)
-
       setMessage('Login successful! Redirecting...')
 
       setTimeout(() => {
@@ -49,7 +46,7 @@ function Login() {
   return (
     <div className="login-page">
       <div className="login-card">
-        <h1>💜 MediCare+</h1>
+        <h1>💙 MediCare+</h1>
         <h2>Welcome Back!</h2>
         <p>Login to manage your medicine reminders.</p>
 
